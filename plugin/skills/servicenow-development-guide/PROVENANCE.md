@@ -8,10 +8,11 @@ Third-party, MIT licensed (see `LICENSE`). Copied, not linked, so it only change
 
 ## Local changes
 
-Two:
+Three:
 
 - The section "Using this with the sn-mcp connector" in `SKILL.md`.
 - The skill is renamed from `servicenow` to `servicenow-development-guide`, in its folder, its `name`, and the paths in its examples.
+- One sentence at the end of the `description`: when the `sn-desk` skill (servicenow-engineering plugin) is available, it leads and this skill serves as its reference library. Added 2026-12-11, so the two don't load side by side for the same question.
 
 Everything else is as published.
 
